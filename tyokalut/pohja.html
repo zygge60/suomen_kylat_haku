@@ -18,7 +18,7 @@ button,input,select{font:inherit;color:inherit}
 a{color:var(--pri2)}
 header{display:flex;gap:14px;align-items:center;padding:8px 16px;background:var(--pri);color:#fff;flex-wrap:wrap}
 header h1{font-size:1.25rem;margin:0;white-space:nowrap;font-weight:600}
-header .sub{font-size:.8rem;opacity:.85;display:block;font-weight:400}
+header .sub{font-size:.8rem;color:#e3f0f4;display:block;font-weight:400}
 .searchwrap{position:relative;flex:1;min-width:260px;max-width:760px}
 #q{width:100%;padding:9px 38px 9px 12px;border-radius:6px;border:0;font-size:1.05rem;color:var(--text)}
 #qClear{position:absolute;right:6px;top:50%;transform:translateY(-50%);border:0;background:none;font-size:1.3rem;cursor:pointer;color:#777;line-height:1;padding:2px 6px}
@@ -165,7 +165,7 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 </head>
 <body data-tab="haku">
 <header>
-  <h1>Suomen kylät 1540–1940<span class="sub">Kansallisarkiston kyläaineiston haku sukututkijoille · versio 1.0</span></h1>
+  <h1>Suomen kylät 1540–1940<span class="sub">Kansallisarkiston kyläaineiston haku sukututkijoille · versio 1.1</span></h1>
   <div class="searchwrap">
     <label for="q" class="vh">Haku</label>
     <input id="q" type="search" placeholder="Kylän nimi, pitäjä, rekisteritunnus tai koordinaatit…" autocomplete="off" spellcheck="false">
@@ -268,6 +268,7 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
           <label><input type="checkbox" data-has="df"> Diplomatarium Fennicum</label>
           <label><input type="checkbox" data-has="a1560"> Asutus 1560-luvulla -viite</label>
           <label><input type="checkbox" data-has="maara"> Kansallisarkiston aineistoja</label>
+          <label><input type="checkbox" data-has="kk"> Karjalan kartat -linkki</label>
           <label><input type="checkbox" data-has="nocoords"> EI koordinaatteja</label>
         </div>
       </div>
@@ -305,7 +306,7 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 
 <nav id="tabs"><button data-tab="haku" class="act">Haku</button><button data-tab="kartta">Kartta</button><button data-tab="kyla">Kylä</button></nav>
 
-<footer>Aineisto: <a href="https://doi.org/10.5281/zenodo.10408884" target="_blank" rel="noopener">Kansallisarkisto, Suomen kylät 1540–1940</a> (versio 1, 20.12.2023), CC BY 4.0 · Nimet: Maanmittauslaitos 2023, CC BY 4.0 · Ohjelman versio 1.0 · Lisätietoja Ohje-sivulla</footer>
+<footer>Aineisto: <a href="https://zenodo.org/records/10408884" target="_blank" rel="noopener">Kansallisarkisto, Suomen kylät 1540–1940</a> (versio 1, 20.12.2023), CC BY 4.0 · Nimet: Maanmittauslaitos 2023, CC BY 4.0 · Ohjelman versio 1.1 · Lisätietoja Ohje-sivulla</footer>
 
 <div id="toast" role="status"></div>
 
@@ -346,6 +347,8 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 
     <h3>Linkit</h3>
     <p>Kaikki linkit avautuvat uuteen välilehteen, joten hakutulos säilyy. <b>Avaa kaikki</b> -painike avaa aineiston linkit. Selaimet sallivat yleensä vain yhden uuden välilehden napsautusta kohden. Silloin painikkeeseen vaihtuu teksti <i>Avaa seuraava</i>, ja jokainen napsautus avaa seuraavan linkin. Kaikki aukeavat kerralla, jos sallit ponnahdusikkunat tälle sivulle (osoiterivin oikean reunan kuvake → <i>Salli aina</i>), mikäli selain tarjoaa valinnan tiedostosta avatulle sivulle.</p>
+    <p><b>Vanhat kartat.</b> Kaikille kylille, joilla on koordinaatit, Karttapalvelut-rivillä on linkki <a href="https://vanhatkartat.fi/" target="_blank" rel="noopener">Vanhat kartat</a> -palveluun. Se avaa vanhat painetut kartat uuteen välilehteen niin, että kylä on kartan keskellä. Palvelu valitsee itse vuoden ja mittakaavan, ja niitä voi vaihtaa palvelun vasemmasta reunasta.</p>
+    <p><b>Karjalan kartat.</b> Luovutetun Karjalan kylille tietokortissa on linkit Maanmittauslaitoksen <a href="https://www.karjalankartat.fi/" target="_blank" rel="noopener">Karjalan kartat</a> -palveluun, jossa ovat Maanmittaushallituksen ja Topografikunnan ennen vuotta 1939 laatimat Karjalan Kannaksen ja Laatokan Karjalan kartat. Linkki avaa palvelun uuteen ikkunaan kylän kohdalle, ja kylän nimi näkyy kartalla kuplassa. Valittavana ovat pitäjänkartta 1:20 000, topografinen kartta 1:20 000 ja topografinen kartta 1:100 000. Kaikilta alueilta ei ole kaikkia karttoja. Luovutetun alueen tuntumassa oleville nykyisen Suomen kylille (enintään 15 km luovutetun alueen kylästä) tarjotaan 1:100 000 -kartta, joka voi myös puuttua. Palvelu ei näytä läntisintä Kannasta (esim. Säkkijärvi, Koivisto), Suomenlahden saaria, Sallaa eikä Petsamoa, joten niiden kylille linkkiä ei ole. Hakuohjelma ei hae eikä tallenna palvelun karttoja; se muodostaa vain linkin. Palvelun käyttöehtojen mukaan se on tarkoitettu henkilökohtaiseen käyttöön, eikä sitä saa käyttää kaupallisesti. Lisäsuodatin <i>Karjalan kartat -linkki</i> näyttää kaikki kylät, joilla linkki on.</p>
 
     <h3>Koordinaatit</h3>
     <table>
@@ -393,15 +396,18 @@ dialog::backdrop{background:rgba(0,0,0,.4)}
 
     <h3>Lähteet ja lisenssit</h3>
     <ul>
-      <li>Kansallisarkisto: <i>Suomen kylät 1540–1940</i>, versio 1 (20.12.2023). CC BY 4.0. <a href="https://doi.org/10.5281/zenodo.10408884" target="_blank" rel="noopener">doi.org/10.5281/zenodo.10408884</a>. Palaute aineistosta: paikkatieto@kansallisarkisto.fi</li>
+      <li>Kansallisarkisto: <i>Suomen kylät 1540–1940</i>, versio 1 (20.12.2023). CC BY 4.0. Aineisto: <a href="https://zenodo.org/records/10408884" target="_blank" rel="noopener">zenodo.org/records/10408884</a> (DOI 10.5281/zenodo.10408884). Palaute aineistosta: paikkatieto@kansallisarkisto.fi</li>
       <li>Nimet: Maanmittauslaitoksen nimistöaineisto 2023_01, CC BY 4.0</li>
       <li>Taustakartat: Esri (maasto-, katu- ja ilmakuvakartta), OpenTopoMap (CC BY-SA), © OpenStreetMapin tekijät (ODbL); venäläiset topografiset kartat 1:21 000 ja 1:42 000 © Maanmittauslaitos, jakelu CSC Paituli (CC BY 4.0)</li>
+      <li>Linkit: Vanhat kartat (<a href="https://vanhatkartat.fi/" target="_blank" rel="noopener">vanhatkartat.fi</a>, Lokimaps), linkitys palvelun ylläpitäjän luvalla; kartat eivät sisälly ohjelmaan</li>
+      <li>Linkit: Maanmittauslaitos, Karjalan kartat -palvelu (<a href="https://www.karjalankartat.fi/" target="_blank" rel="noopener">karjalankartat.fi</a>); kartat eivät sisälly ohjelmaan</li>
       <li>Karttakirjasto: Leaflet 1.9.4 (BSD 2-Clause)</li>
     </ul>
     <p class="sub" id="buildInfo"></p>
 
     <h3>Ohjelman tekijä</h3>
-    <p>Jari Aro<br>jari.t.aro (at) gmail.com<br>Versio 1.0</p>
+    <p>Jari Aro<br>jari.t.aro (at) gmail.com<br>Versio 1.1</p>
+    <p class="sub">Muutokset versiossa 1.1 (1.12.2026): tietokorttiin linkit Vanhat kartat -palveluun kaikille kylille, joilla on koordinaatit, ja Maanmittauslaitoksen Karjalan kartat -palveluun luovutetun Karjalan kylille; lisäsuodatin <i>Karjalan kartat -linkki</i>; CSV-tallennukseen sarakkeet <i>vanhatkartat</i> ja <i>karjalankartat</i>.</p>
   </div>
 </dialog>
 
@@ -506,6 +512,11 @@ const Koord = {
     return ecef2geo(...helmertKKJtoETRS(geo2ecef(kl, kn, 'INTL')), 'GRS80');
   },
   gkToWgs(E, N) { const z = Math.floor(E / 1e6); return tmInv(E, N, PROJ.gk(z)); },
+  // KKJ-peruskoordinaatiston kaista z (kaista 4 = EPSG:2394, Karjalan kartat -palvelun koordinaatisto)
+  wgsToKKJ(lat, lon, z) {
+    const [kl, kn] = ecef2geo(...helmertETRStoKKJ(geo2ecef(lat, lon, 'GRS80')), 'INTL');
+    const [E, N] = tmFwd(kl, kn, PROJ.kkj(z)); return { E, N };
+  },
   // KKJ-yleislehtijako (vanha peruskarttalehtijako): lehdet ovat 10 km × 10 km -ruutuja KKJ:n kaistakoordinaatistossa.
   // 1:100 000 -lehti (4 numeroa) = 40 km × 30 km, jaettu 12 peruskarttalehteen (01–12, sarakkeittain lounaasta),
   // 1:10 000 -lehti = neljännes A (lounas), B (luode), C (kaakko), D (koillinen).
@@ -642,6 +653,53 @@ const ROWS = RAW.r.map((a, i) => {
   return r;
 });
 const BY_ID = new Map(ROWS.map(r => [r.id, r]));
+
+/* Karjalan kartat (Maanmittauslaitos, https://www.karjalankartat.fi/)
+   Ohjelma muodostaa vain linkin palveluun. Palvelun karttoja tai muuta aineistoa ei haeta eikä tallenneta
+   (palvelun käyttöehdot: henkilökohtainen käyttö, ei kaupallista käyttöä, ei aineiston ohjelmallista kopiointia).
+   Linkin muoto on sama kuin palvelun oman Tee linkki -toiminnon: ?E=&N= (KKJ kaista 4, EPSG:2394), scale, base, text.
+   Karttatasojen tunnukset (base) ovat palvelun OpenLayers-tasojen tunnuksia; jos palvelu muuttuu, ne päivitetään tähän. */
+const KK = {
+  url: 'https://www.karjalankartat.fi/',
+  box: { e1: 4420000, e2: 4660000, n1: 6650000, n2: 7040000 },   // palvelun karttarajaus (MAX_BOUNDS)
+  rajaKm: 15,                                                     // nykyisen Suomen kylät enintään näin lähellä luovutetun alueen kylää
+  maps: {
+    pitaja20: ['Pitäjänkartta 1:20 000', 'OpenLayers.Layer.WMS_6', 20000],
+    topo20: ['Topografinen kartta 1:20 000', 'OpenLayers.Layer.WMS_4', 20000],
+    topo100: ['Topografinen kartta 1:100 000', 'OpenLayers.Layer.WMS_2', 50000]
+  },
+  keys: r => r.kk.cls === 'luo' ? ['pitaja20', 'topo20', 'topo100'] : ['topo100'],
+  link(r, key) {
+    const [, base, scale] = this.maps[key];
+    const txt = r.nimi + (r.oldParish ? ` (${r.oldParish})` : '');
+    return `${this.url}?language=fi&E=${Math.round(r.kk.E)}&N=${Math.round(r.kk.N)}&scale=${scale}&base=${base}&text=${encodeURIComponent(txt)}`;
+  }
+};
+// r.kk = { E, N, cls }: cls 'luo' = luovutettu alue (kaikki kartat), 'raja' = nykyistä Suomea luovutetun alueen tuntumassa (1:100 000).
+// r.kkUlko = luovutetun alueen kylä palvelun karttarajauksen ulkopuolella (esim. läntinen Kannas, Petsamo).
+(function laskeKarjalanKartat() {
+  const B = KK.box, near = [], luo = [];
+  for (const r of ROWS) {
+    if (r.x == null || r.lat < 59.5 || r.lat > 63.5 || r.lon < 26 || r.lon > 34) { if (r.status === 'luo' && r.x != null) r.kkUlko = true; continue; }
+    const { E, N } = Koord.wgsToKKJ(r.lat, r.lon, 4);
+    const inside = E >= B.e1 && E <= B.e2 && N >= B.n1 && N <= B.n2;
+    if (r.status === 'luo') { luo.push(r); if (inside) r.kk = { E, N, cls: 'luo' }; else r.kkUlko = true; }
+    else if (inside) near.push([r, E, N]);
+    if (r.x != null) r._kkAll = true;
+  }
+  const pool = ROWS.filter(o => o._kkAll);
+  const lim = (KK.rajaKm * 1000) ** 2;
+  for (const [r, E, N] of near) {
+    // aiemmin lakanneet kylät: luovutetulla alueella, jos viidestä lähimmästä kylästä vähintään kolme on luovutetun alueen kyliä
+    if (r.status === 'lak') {
+      const nb = [];
+      for (const o of pool) { if (o === r) continue; const d = (o.x - r.x) ** 2 + (o.y - r.y) ** 2; if (nb.length < 5 || d < nb[nb.length - 1][0]) { nb.push([d, o]); nb.sort((a, b) => a[0] - b[0]); if (nb.length > 5) nb.pop(); } }
+      if (nb.filter(([, o]) => o.status === 'luo').length >= 3) { r.kk = { E, N, cls: 'luo' }; continue; }
+    }
+    if (luo.some(o => (o.x - r.x) ** 2 + (o.y - r.y) ** 2 <= lim)) r.kk = { E, N, cls: 'raja' };
+  }
+  pool.forEach(o => delete o._kkAll);
+})();
 const N_ALL = ROWS.length;
 
 // Pitäjäluettelo ehdotuksia varten
@@ -879,7 +937,7 @@ function renderChips(st) {
   if (st.idq) c.push(['idq', `Tunniste ${st.idq}`]);
   if (S.point) c.push(['point', `${st.radius} km säteellä: ${S.point.label}`]);
   if (st.inView) c.push(['inView', 'Vain kartan näkyvä alue']);
-  const hasNames = { coords: 'on koordinaatit', nocoords: 'ei koordinaatteja', placeid: 'Nimistö-linkki', wd: 'Wikidata', yso: 'YSO-paikat', beb: 'Bebyggelsenamn', her: 'Heraldica', df: 'Diplomatarium Fennicum', a1560: 'Asutus 1560 -viite', maara: 'KA:n aineistoja' };
+  const hasNames = { coords: 'on koordinaatit', nocoords: 'ei koordinaatteja', placeid: 'Nimistö-linkki', wd: 'Wikidata', yso: 'YSO-paikat', beb: 'Bebyggelsenamn', her: 'Heraldica', df: 'Diplomatarium Fennicum', a1560: 'Asutus 1560 -viite', maara: 'KA:n aineistoja', kk: 'Karjalan kartat -linkki' };
   st.has.forEach(h => c.push(['has:' + h, hasNames[h]]));
   $('#chips').innerHTML = c.map(([k, t]) => `<span class="chip">${esc(t)}<button data-chip="${k}" title="Poista ehto" aria-label="Poista ehto">×</button></span>`).join('');
 }
@@ -1285,6 +1343,8 @@ function pkFor(r) {
   }).sort((a, b) => (b.own - a.own) || coll.compare(a.label, b.label));
   return { ylj: y, maps };
 }
+// Vanhat kartat (https://vanhatkartat.fi/, Lokimaps): linkki muodossa #zoom/lat/lon, kylä kartan keskellä. Linkitykseen on palvelun ylläpitäjän lupa.
+const vanhatKartatUrl = r => `https://vanhatkartat.fi/#12.59/${r.lat.toFixed(5)}/${r.lon.toFixed(5)}`;
 function linksFor(r) {
   const own = [], maps = [];
   if (r.placeid) own.push(['Nimistö (MML)', 'http://paikkatiedot.fi/so/1000772/' + r.placeid, 'Paikannimen tietokortti, Maanmittauslaitos']);
@@ -1299,6 +1359,7 @@ function linksFor(r) {
     maps.push(['OpenStreetMap', `https://www.openstreetmap.org/?mlat=${la}&mlon=${lo}#map=14/${la}/${lo}`, 'OpenStreetMap']);
     maps.push(['Google Maps', `https://www.google.com/maps/search/?api=1&query=${la},${lo}`, 'Google Maps']);
     maps.push(['Paikkatietoikkuna', `https://kartta.paikkatietoikkuna.fi/?lang=fi&zoomLevel=10&coord=${r.x}_${r.y}&showMarker=true`, 'Paikkatietoikkuna – Maanmittauslaitoksen karttapalvelu, mm. historialliset ilmakuvat']);
+    maps.push(['Vanhat kartat', vanhatKartatUrl(r), 'Vanhat kartat (vanhatkartat.fi) – vanhat painetut kartat; kylä on kartan keskellä']);
   }
   return { own, maps };
 }
@@ -1321,6 +1382,17 @@ function nearest(r, n = 6) {
   const arr = [];
   for (const o of ROWS) { if (o === r || o.x == null) continue; const d = Math.hypot(o.x - r.x, o.y - r.y); if (arr.length < n || d < arr[arr.length - 1][0]) { arr.push([d, o]); arr.sort((a, b) => a[0] - b[0]); if (arr.length > n) arr.pop(); } }
   return arr;
+}
+function kkHtml(r, lk) {
+  if (r.kk) {
+    const links = KK.keys(r).map(k => [KK.maps[k][0], KK.link(r, k), 'Avaa Karjalan kartat -palvelu uuteen ikkunaan kylän kohdalle']);
+    const note = r.kk.cls === 'luo'
+      ? 'Kartta avautuu kylän kohdalle ja kylän nimi näkyy kartalla. Kaikilta alueilta ei ole kaikkia karttoja; karttaa voi vaihtaa palvelun vasemmasta reunasta.'
+      : 'Kylä on luovutetun alueen tuntumassa. Karjalan kartoissa voi olla 1:100 000 -kartta tältä kohdalta, mutta se voi myös puuttua (musta tai valkoinen alue).';
+    return `<div class="sub" style="margin-top:8px">Karjalan kartat (Maanmittauslaitos), ennen vuotta 1939 laaditut kartat:</div><div class="links">${lk(links)}</div><div class="note">${note} Palvelu on tarkoitettu henkilökohtaiseen käyttöön.</div>`;
+  }
+  if (r.kkUlko) return '<div class="note">Karjalan kartat -palvelu ei näytä tätä aluetta (palvelun karttarajauksen ulkopuolella), joten linkkiä ei ole.</div>';
+  return '';
 }
 let openQueue = null;
 function renderCard(r) {
@@ -1362,6 +1434,7 @@ function renderCard(r) {
     <h3>Linkit <span class="sub">(avautuvat uuteen välilehteen)</span></h3>
     ${own.length ? `<div class="links">${lk(own)}</div>${own.length > 1 ? `<div class="row2" style="margin-top:6px"><button class="btn sm" id="openAll">Avaa kaikki ${own.length} linkkiä</button></div><div class="note" id="openAllNote" hidden></div>` : ''}` : '<div class="sub">Aineistossa ei ole linkkejä tälle kylälle.</div>'}
     ${maps.length ? `<div class="sub" style="margin-top:8px">Karttapalvelut:</div><div class="links">${lk(maps)}</div>` : ''}
+    ${kkHtml(r, lk)}
     ${pkHtml(r)}
     <h3>Koordinaatit</h3>
     ${coordHtml}
@@ -1464,14 +1537,14 @@ function exportRows(rows, fmt, base) {
   const withC = rows.filter(r => r.x != null), skipped = rows.length - withC.length;
   const L2 = r => { const { own } = linksFor(r); return own.map(([t, u]) => `${t}: ${u}`).join('\n'); };
   if (fmt === 'csv') {
-    const head = ['id', 'nimi', 'nimi_2', 'nimi_muu', 'start', 'end', ...YEARS.map(y => 'v' + y), 'tila', 'rekisteritunnus', 'rekisterikunta2013', 'rekisterikyla2013', 'asutus1560luv', 'maara', 'x_tm35fin', 'y_tm35fin', 'lat_wgs84', 'lon_wgs84', 'yleislehtijako', 'placeid', 'wikidata', 'ysopaikka', 'bebyggelsenamn', 'heraldica', 'df', 'karttapaikka'];
+    const head = ['id', 'nimi', 'nimi_2', 'nimi_muu', 'start', 'end', ...YEARS.map(y => 'v' + y), 'tila', 'rekisteritunnus', 'rekisterikunta2013', 'rekisterikyla2013', 'asutus1560luv', 'maara', 'x_tm35fin', 'y_tm35fin', 'lat_wgs84', 'lon_wgs84', 'yleislehtijako', 'placeid', 'wikidata', 'ysopaikka', 'bebyggelsenamn', 'heraldica', 'df', 'karttapaikka', 'vanhatkartat', 'karjalankartat'];
     const q = v => { v = String(v ?? ''); return /[;"\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; };
     const dec = n => n == null ? '' : n.toFixed(6).replace('.', ',');
     const lines = [head.join(';')];
     for (const r of rows) {
       const { own } = linksFor(r), lu = t => (own.find(o => o[0].startsWith(t)) || [])[1] || '';
       lines.push([r.id, r.nimi, r.nimi2, r.muut.join('; '), r.start, r.end, ...r.v, statusText(r), r.rt, r.rkunta, r.rkyla, r.a1560, r.maara, r.x ?? '', r.y ?? '', dec(r.lat), dec(r.lon), r.x != null ? ((Koord.ylj(r.lat, r.lon) || {}).sheet || '') : '',
-        lu('Nimistö'), lu('Wikidata'), lu('YSO'), lu('Bebyggelsenamn'), lu('Heraldica'), lu('Diplomatarium'), lu('Karttapaikka')].map(q).join(';'));
+        lu('Nimistö'), lu('Wikidata'), lu('YSO'), lu('Bebyggelsenamn'), lu('Heraldica'), lu('Diplomatarium'), lu('Karttapaikka'), r.x != null ? vanhatKartatUrl(r) : '', r.kk ? KK.link(r, KK.keys(r)[0]) : ''].map(q).join(';'));
     }
     download('﻿' + lines.join('\r\n'), base + '.csv', 'text/csv');
     toast(`Tallennettu ${fmtInt(rows.length)} kylää CSV-tiedostoon`);
@@ -1601,7 +1674,7 @@ function showTab(t) {
   if (t === 'kartta' && MAP) setTimeout(() => MAP.invalidateSize(), 50);
 }
 $$('#tabs button').forEach(b => b.addEventListener('click', () => showTab(b.dataset.tab)));
-const OHJELMAN_VERSIO = '1.0';
+const OHJELMAN_VERSIO = '1.1';
 $('#buildInfo').textContent = `Versio ${OHJELMAN_VERSIO} · rakennettu ${RAW.meta.rakennettu} tiedostosta ${RAW.meta.csv}`;
 
 /* ======================================================================

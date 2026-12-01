@@ -15,6 +15,7 @@ oman karttalehden pitäjänkarttaan.
 
 Tuottaa samaan kansioon kuin CSV:
     suomen_kylat_haku.html   – hakuohjelma
+    index.html               – sama hakuohjelma, jotta se aukeaa GitHub Pagesissa kansion osoitteesta
     suomen_kylat_v1.json     – aineisto JSON-muodossa (WGS84-koordinaatit lisättynä)
 
 Vaatii vain Pythonin (3.8+) vakiokirjaston.
@@ -280,8 +281,14 @@ def main():
     html_path = os.path.join(outdir, "suomen_kylat_haku.html")
     with open(html_path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(html)
+    # Sama ohjelma nimellä index.html: GitHub Pages ja muut verkkopalvelimet
+    # avaavat sen suoraan kansion osoitteesta.
+    index_path = os.path.join(outdir, "index.html")
+    with open(index_path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(html)
 
     report.append("Kirjoitettu: %s (%d kt)" % (html_path, os.path.getsize(html_path) // 1024))
+    report.append("Kirjoitettu: %s (sama ohjelma GitHub Pagesia varten)" % index_path)
     report.append("Kirjoitettu: %s (%d kt)" % (json_path, os.path.getsize(json_path) // 1024))
     print("\n".join(report))
 
