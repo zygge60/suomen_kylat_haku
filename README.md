@@ -51,7 +51,7 @@ Haku toimii ilman verkkoyhteyttä. Taustakartat ja ulkoiset linkit tarvitsevat v
 | `index.html` | Sama hakuohjelma GitHub Pagesia ja muita verkkopalvelimia varten |
 | `suomen_kylat_v1.json` | Koko aineisto JSON-muodossa, mukana WGS84-koordinaatit ja täydet linkit |
 | `Suomen_kylat_v1.csv` | Kansallisarkiston alkuperäinen aineisto (Zenodo) |
-| `docs/Suomen_kylat_haku_kayttoohje.pdf` | Käyttöohje |
+| `docs/Suomen_kylat_haku_kayttoohje.pdf` | Käyttöohje (versio 1.1) |
 | `tyokalut/build.py` | Rakennusskripti, joka tekee ohjelman CSV-tiedostosta |
 | `tyokalut/pohja.html` | Ohjelman pohja (käyttöliittymä ja ohjelmakoodi) |
 | `tyokalut/pitajankartasto_astia.tsv` | Pitäjänkartaston karttaluettelo Astia-tunnisteineen |
@@ -85,7 +85,6 @@ Pitäjänkartaston luettelo on haettu Astiasta 26.11.2026. Jos Kansallisarkisto 
 - OpenStreetMapin ja CARTOn karttapalvelimet estävät karttakuvat, kun sivu avataan tiedostosta. Siksi taustakarttoina käytetään Esrin karttoja ja OpenTopoMapia.
 - Senaatin kartastosta ei ole avointa väritettyä karttapalvelua. Ohjelmassa on Maanmittauslaitoksen georeferoima mustavalkoinen versio (CSC:n Paituli-palvelu). Se kattaa Lounais-Suomen, Uudenmaan, Kymenlaakson, Hämeen ja Satakunnan, ja se näkyy vasta lähennettäessä noin mittakaavasta 1:140 000 alkaen.
 - Karjalan kartat -palvelu ei näytä läntisintä Kannasta (esim. Säkkijärvi, Koivisto), Suomenlahden saaria, Sallaa eikä Petsamoa; näiden 105 kylän tietokortissa kerrotaan, ettei linkkiä ole. Kaikilta alueilta ei myöskään ole kaikkia karttoja. Linkit käyttävät palvelun karttatasojen tunnuksia; jos Maanmittauslaitos muuttaa palvelua, kartta aukeaa silti kylän kohdalle, mutta ilman nimeä ja oletuskartalla.
-- Käyttöohjeen PDF (`docs/`) on kirjoitettu versiolle 1.0. Karjalan kartat -linkit on kuvattu ohjelman Ohje-sivulla.
 - Selaimet avaavat yleensä vain yhden uuden välilehden napsautusta kohden. Tietokortin *Avaa kaikki* -painike avaa siksi linkit tarvittaessa yksi kerrallaan.
 
 ## Lähteet ja lisenssit
@@ -103,7 +102,7 @@ Kun käytät aineistoa tai ohjelmalla tehtyjä karttakuvia, mainitse lähteet. O
 
 ## Muutokset
 
-- **1.1 (1.12.2026):** tietokorttiin linkit Vanhat kartat -palveluun kaikille kylille, joilla on koordinaatit, ja Maanmittauslaitoksen Karjalan kartat -palveluun luovutetun Karjalan kylille; lisäsuodatin *Karjalan kartat -linkki*; CSV-tallennukseen sarakkeet `vanhatkartat` ja `karjalankartat`; ohjelma myös nimellä `index.html` GitHub Pagesia varten. Aineisto on sama kuin versiossa 1.0.
+- **1.1 (1.12.2026):** tietokorttiin linkit Vanhat kartat -palveluun kaikille kylille, joilla on koordinaatit, ja Maanmittauslaitoksen Karjalan kartat -palveluun luovutetun Karjalan kylille; lisäsuodatin *Karjalan kartat -linkki*; CSV-tallennukseen sarakkeet `vanhatkartat` ja `karjalankartat`; ohjelma myös nimellä `index.html` GitHub Pagesia varten; käyttöohje päivitetty. Aineisto on sama kuin versiossa 1.0.
 - **1.0 (26.11.2026):** ensimmäinen versio.
 
 ## Tekijä
