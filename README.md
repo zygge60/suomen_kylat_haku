@@ -84,7 +84,7 @@ Pitäjänkartaston luettelo on haettu Astiasta 26.11.2026. Jos Kansallisarkisto 
 
 ## Lähteet ja lisenssit
 
-- **Kyläaineisto:** Kansallisarkisto, *Suomen kylät 1540–1940*, versio 1 (20.12.2023). CC BY 4.0. https://doi.org/10.5281/zenodo.10408884. Aineistoon on tehty yksi korjaus: Wikidata-linkistä (Hummelkila, Siuntio) puuttui Q-kirjain.
+- **Kyläaineisto:** Kansallisarkisto, *Suomen kylät 1540–1940*, versio 1 (20.12.2023). CC BY 4.0. https://zenodo.org/records/10408884 https://doi.org/10.5281/zenodo.10408884. Aineistoon on tehty yksi korjaus: Wikidata-linkistä (Hummelkila, Siuntio) puuttui Q-kirjain.
 - **Paikannimet:** Maanmittauslaitoksen nimistöaineisto 2023_01, CC BY 4.0 (osana kyläaineistoa).
 - **Pitäjänkartaston luettelo:** Kansallisarkiston Astia-palvelu, sarja *Ia.\* Pitäjänkartasto (1749–1917)*.
 - **Senaatin kartaston aikaiset kartat:** venäläiset topografiset kartat 1:21 000 ja 1:42 000 © Maanmittauslaitos, jakelu CSC Paituli (CC BY 4.0).
